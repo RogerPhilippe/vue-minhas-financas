@@ -41,5 +41,8 @@
     "> 1%",
     "last 2 versions",
     "not dead"
-  ]
+  ],
+  "overrides": {
+    "websocket-driver": "^0.8.3"
+  }
 }
